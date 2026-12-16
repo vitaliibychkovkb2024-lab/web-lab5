@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лабораторна робота №4 — Кушина Р.Р.</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="light-theme">
+    <header>
+        <h1>Лабораторна робота №4: Робота із JavaScript</h1>
+        <button id="theme-toggle">Змінити тему (День/Ніч)</button>
+    </header>
+
+    <main>
+        <section id="comments-section">
+            <h2>Відгуки попередніх роботодавців</h2>
+            <div id="comments-container">Завантаження коментарів...</div>
+        </section>
+
+        <!-- Модальне вікно -->
+        <div id="modal-overlay" class="hidden">
+            <div id="contact-modal">
+                <h3>Зворотний зв'язок</h3>
+                <p>Будь ласка, заповніть форму:</p>
+                <!-- ЗАМІНИ ПОСИЛАННЯ НИЖЧЕ НА СВІЙ ЕНДПОІНТ З FORMSPREE -->
+                <form action="https://formspree.io/f/ВАШ_ЕНДПОІНТ" method="POST" id="feedback-form">
+                    <input type="text" name="name" placeholder="Ваше ім'я" required>
+                    <input type="email" name="email" placeholder="Ваш Email" required>
+                    <input type="tel" name="phone" placeholder="Номер телефону" required>
+                    <textarea name="message" placeholder="Ваше повідомлення" required></textarea>
+                    <button type="submit">Відправити</button>
+                </form>
+                <button id="close-modal">Закрити</button>
+            </div>
+        </div>
+    </main>
+
+    <footer id="main-footer">
+        <h3>Системна інформація з localStorage:</h3>
+        <div id="storage-info"></div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
